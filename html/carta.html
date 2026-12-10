@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/style_carta.css" />
+</head>
+<body>
+  <header class="top-bar">
+    <div class="logo">❤️ Carta para Alis</div>
+    <div class="top-right">
+      <button id="audioBtn" class="login-btn" onclick="toggleAudio()">Reproducir Música</button>
+      <audio id="miAudio" loop preload="auto">
+        <source src="../audio/amor_sin_comdicion_pista.mp3" type="audio/mpeg">
+      </audio>
+      <button class="login-btn"><a href="../index.html">Inicio</a></button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="visor-pdf">
+    <iframe
+        src="../pdfjs/web/viewer.html?file=../../pdf/Carta_Para_Alis.pdf"
+        title="Carta para Alis">
+    </iframe>
+</div>
+    <div class="grid">
+      <!-- Aquí irán imágenes de fondo -->
+      <script src="../js/script_carta.js"></script>
+    </div>
+  </section>
+
+  <footer class="benefits">
+    <p>By IsDB</p>
+  </footer>
+</body>
+</html>
